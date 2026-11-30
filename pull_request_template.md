@@ -1,25 +1,20 @@
-## Related issue
+<!-- Reglas: process/pull-requests.md, process/merging.md y ai/guardrails.md en nuon-gconomic/eng-handbook. -->
 
-Closes #XXXX
+## Qué cambia
 
-## Description
+## Por qué
 
-<!-- What changes and why. Link the ADR or runbook when one applies. -->
+Closes #
 
-## Type of change
+## Cómo lo probé
 
-- [ ] Bug fix
-- [ ] Feature
-- [ ] Refactor or cleanup
-- [ ] Documentation
-- [ ] Platform, tooling or infrastructure
+## Asistencia de IA
 
-## How it was tested
-
-<!-- CI runs the suites and the images that the change touches. Here: what you checked by hand and its output. -->
+<!-- AIG-02: herramienta y qué partes generó. Escribe «Ninguna» si no usaste IA. -->
 
 ## Checklist
 
-- [ ] Tests added or updated when behaviour changes
-- [ ] Documentation in step with the change
-- [ ] No secrets, no databases, no generated files
+- [ ] El PR resuelve una sola cosa (PR-01).
+- [ ] CI está en verde (PR-04).
+- [ ] Si agrega dependencias, están justificadas arriba (SIM-03).
+- [ ] Si toca un área sensible, pedí review a su CODEOWNER (AIG-04).
